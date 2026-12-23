@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180" fill="#fff" font-family="Arial, sans-serif" text-anchor="middle">
+<defs>
+  <clipPath id="frame"><rect width="400" height="180" rx="25"/></clipPath>
+  <radialGradient id="a0"><stop stop-color="#453857"/><stop offset="1" stop-color="#453857" stop-opacity="0"/></radialGradient>
+  <radialGradient id="a1"><stop stop-color="#182355"/><stop offset="1" stop-color="#182355" stop-opacity="0"/></radialGradient>
+</defs>
+
+<g clip-path="url(#frame)">
+  <rect width="100%" height="100%" fill="#0b0c18"/>
+  <ellipse cx="206" cy="35" rx="178" ry="115" fill="url(#a0)"/>
+  <ellipse cx="38" cy="154" rx="233" ry="124" fill="url(#a1)"/>
+  <g opacity=".32" fill="#565991"><path d="M0 0L206 87 400 9V60L205 88 0 48Z"/><path d="M0 162L206 88 400 168V180L200 88 102 180H0Z"/></g>
+  <g transform="translate(200 68) rotate(-27)"><circle r="24" fill="#7986ec"/><ellipse rx="43" ry="12" stroke="#eee9ff" stroke-width="4" fill="none"/><path d="M-23 -2a23 23 0 0 1 46 0" fill="#bdc6ff"/></g>
+  <text x="201" y="147" font-size="28" font-weight="bold" letter-spacing="6">ORBIT</text>
+  <path d="M351 44l19-19m-16 0h16v16" stroke="#cccedd" stroke-width="3" fill="none"/>
+</g>
+</svg>

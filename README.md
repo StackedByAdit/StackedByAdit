@@ -15,7 +15,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StackedByAdit/StackedByAdit/output/github-contribution-grid-snake-dark.svg?v=violet">
-  <img width="100%" alt="Contribution calendar updated daily" src="https://raw.githubusercontent.com/StackedByAdit/StackedByAdit/output/github-contribution-grid-snake.svg">
+  <img width="100%" alt="Contribution calendar updated daily" src="https://raw.githubusercontent.com/StackedByAdit/StackedByAdit/output/github-contribution-grid-snake.svg?v=violet">
 </picture>
 
 <p align="center"><sub>2,586 contributions · 278 active days · 40 public repositories · Dec 23, 2026</sub></p>

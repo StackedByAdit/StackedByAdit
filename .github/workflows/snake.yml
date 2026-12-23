@@ -24,6 +24,13 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=#522d50&color_dots=#eeeef4,#c7c4db,#8e84b9,#635795,#43386e
             dist/github-contribution-grid-snake-dark.svg?color_snake=#f4e5fa&color_dots=#191922,#303045,#514567,#7f649a,#bf8dc1
 
+      - name: Check both palettes before publishing
+        run: |
+          grep -Fq -- '--cs:#f4e5fa' dist/github-contribution-grid-snake-dark.svg
+          grep -Fq -- '--c4:#bf8dc1' dist/github-contribution-grid-snake-dark.svg
+          grep -Fq -- '--cs:#522d50' dist/github-contribution-grid-snake.svg
+          grep -Fq -- '--c4:#43386e' dist/github-contribution-grid-snake.svg
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

@@ -9,6 +9,8 @@ on:
 permissions:
   contents: write
 
+concurrency: publish-contribution-snake
+
 jobs:
   generate:
     runs-on: ubuntu-latest

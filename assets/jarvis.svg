@@ -1,18 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180" fill="#fff" font-family="Arial, sans-serif" text-anchor="middle">
-<defs>
-  <clipPath id="frame"><rect width="400" height="180" rx="25"/></clipPath>
-  <radialGradient id="a0"><stop stop-color="#202b64"/><stop offset="1" stop-color="#202b64" stop-opacity="0"/></radialGradient>
-  <radialGradient id="a1"><stop stop-color="#1a4766"/><stop offset="1" stop-color="#1a4766" stop-opacity="0"/></radialGradient>
-</defs>
-<style>.drift{animation:drift 10s ease-in-out infinite alternate}.pulse{animation:pulse 4s ease-in-out infinite alternate}
-@keyframes drift{from{transform:translate(-55px,12px)}to{transform:translate(55px,-12px)}}@keyframes pulse{from{opacity:.45}to{opacity:1}} @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<g clip-path="url(#frame)">
-  <rect width="100%" height="100%" fill="#0b0c18"/>
-  <ellipse cx="176" cy="94" rx="154" ry="142" fill="url(#a0)"/>
-  <ellipse cx="243" cy="180" rx="137" ry="114" fill="url(#a1)"/>
-  <g class="pulse"><rect x="4" y="-3" width="2" height="219" fill="#569fc7" opacity="0.03"/><rect x="345" y="-21" width="2" height="219" fill="#569fc7" opacity="0.04"/><rect x="273" y="-42" width="5" height="219" fill="#569fc7" opacity="0.12"/><rect x="254" y="-53" width="5" height="219" fill="#569fc7" opacity="0.17"/><rect x="257" y="6" width="5" height="219" fill="#569fc7" opacity="0.01"/><rect x="212" y="45" width="3" height="219" fill="#569fc7" opacity="0.01"/><rect x="152" y="-70" width="4" height="219" fill="#569fc7" opacity="0.16"/><rect x="226" y="-11" width="2" height="219" fill="#569fc7" opacity="0.10"/><rect x="52" y="43" width="5" height="219" fill="#569fc7" opacity="0.04"/><rect x="172" y="5" width="6" height="219" fill="#569fc7" opacity="0.17"/><rect x="65" y="40" width="6" height="219" fill="#569fc7" opacity="0.04"/><rect x="253" y="44" width="1" height="219" fill="#569fc7" opacity="0.01"/><rect x="139" y="-56" width="1" height="219" fill="#569fc7" opacity="0.12"/><rect x="31" y="46" width="4" height="219" fill="#569fc7" opacity="0.06"/><rect x="128" y="42" width="3" height="219" fill="#569fc7" opacity="0.16"/><rect x="363" y="-4" width="1" height="219" fill="#569fc7" opacity="0.01"/><rect x="324" y="-45" width="5" height="219" fill="#569fc7" opacity="0.10"/><rect x="129" y="4" width="4" height="219" fill="#569fc7" opacity="0.07"/><rect x="205" y="28" width="5" height="219" fill="#569fc7" opacity="0.05"/><rect x="47" y="-12" width="1" height="219" fill="#569fc7" opacity="0.04"/><rect x="188" y="-13" width="3" height="219" fill="#569fc7" opacity="0.14"/><rect x="99" y="-40" width="6" height="219" fill="#569fc7" opacity="0.08"/><rect x="173" y="-69" width="6" height="219" fill="#569fc7" opacity="0.15"/><rect x="125" y="26" width="5" height="219" fill="#569fc7" opacity="0.07"/><rect x="289" y="-30" width="3" height="219" fill="#569fc7" opacity="0.15"/><rect x="261" y="-65" width="4" height="219" fill="#569fc7" opacity="0.19"/><rect x="357" y="-13" width="5" height="219" fill="#569fc7" opacity="0.14"/><rect x="14" y="1" width="3" height="219" fill="#569fc7" opacity="0.01"/><rect x="289" y="-3" width="5" height="219" fill="#569fc7" opacity="0.08"/><rect x="89" y="-58" width="5" height="219" fill="#569fc7" opacity="0.16"/><rect x="144" y="28" width="4" height="219" fill="#569fc7" opacity="0.12"/><rect x="140" y="-48" width="2" height="219" fill="#569fc7" opacity="0.08"/><rect x="189" y="-80" width="3" height="219" fill="#569fc7" opacity="0.04"/><rect x="51" y="7" width="3" height="219" fill="#569fc7" opacity="0.18"/><rect x="230" y="20" width="2" height="219" fill="#569fc7" opacity="0.05"/><rect x="350" y="-28" width="4" height="219" fill="#569fc7" opacity="0.04"/><rect x="45" y="2" width="3" height="219" fill="#569fc7" opacity="0.02"/><rect x="354" y="-20" width="3" height="219" fill="#569fc7" opacity="0.01"/><rect x="198" y="-60" width="3" height="219" fill="#569fc7" opacity="0.11"/><rect x="390" y="10" width="5" height="219" fill="#569fc7" opacity="0.04"/><rect x="267" y="-62" width="4" height="219" fill="#569fc7" opacity="0.11"/><rect x="239" y="5" width="4" height="219" fill="#569fc7" opacity="0.08"/><rect x="162" y="-75" width="4" height="219" fill="#569fc7" opacity="0.04"/><rect x="107" y="-13" width="3" height="219" fill="#569fc7" opacity="0.06"/><rect x="241" y="9" width="2" height="219" fill="#569fc7" opacity="0.08"/><rect x="18" y="-54" width="2" height="219" fill="#569fc7" opacity="0.14"/><rect x="266" y="-22" width="5" height="219" fill="#569fc7" opacity="0.02"/><rect x="205" y="-42" width="3" height="219" fill="#569fc7" opacity="0.07"/><rect x="57" y="-7" width="3" height="219" fill="#569fc7" opacity="0.03"/><rect x="52" y="-21" width="6" height="219" fill="#569fc7" opacity="0.06"/><rect x="127" y="-58" width="3" height="219" fill="#569fc7" opacity="0.09"/><rect x="99" y="-6" width="3" height="219" fill="#569fc7" opacity="0.17"/><rect x="194" y="-20" width="3" height="219" fill="#569fc7" opacity="0.11"/><rect x="128" y="-12" width="1" height="219" fill="#569fc7" opacity="0.18"/><rect x="151" y="-22" width="3" height="219" fill="#569fc7" opacity="0.08"/></g>
-  <g stroke="#e1faff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="164" y="41" width="72" height="54" rx="11" fill="#101931"/><path d="M179 56l12 12-12 12m21 0h17"/></g>
-  <text x="201" y="147" font-size="28" font-weight="bold" letter-spacing="6">JARVIS</text>
-  <path d="M351 44l19-19m-16 0h16v16" stroke="#cccedd" stroke-width="3" fill="none"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180">
+  <defs>
+    <clipPath id="card"><rect width="400" height="180" rx="23"/></clipPath>
+    <filter id="mist" x="-50%" y="-75%" width="200%" height="250%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="23"/>
+    </filter>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .tide { animation: flow 10s ease-in-out infinite alternate }
+      @keyframes flow {
+        from { transform: translate(60px, -18px) }
+        to { transform: translate(-84px, 28px) }
+      }
+    }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="400" height="180" fill="#0b1116"/>
+    <g class="tide">
+      <g filter="url(#mist)" fill="none">
+        <path d="M-120 84C35 274 122 75 218 90S372 184 542 -34" stroke="#416a83" stroke-width="60" opacity=".32"/>
+        <path d="M-130 201C102 163 94 234 237 85S390 93 560 24" stroke="#548c80" stroke-width="39" opacity=".52"/>
+      </g>
+    </g>
+    <g fill="none" stroke="#cce2e0" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="166" y="38" width="68" height="50" rx="11" fill="#101b23" fill-opacity=".55"/>
+      <path d="M181 53l10 10-10 10m20 0h17"/>
+    </g>
+    <text x="200" y="141" text-anchor="middle" fill="#edf6f5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="41" font-weight="600" letter-spacing="-.8">Jarvis</text>
+    <path d="M350 47l19-19m-17 0h17v17" stroke="#c0d6d8" stroke-opacity=".76" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  </g>
 </svg>

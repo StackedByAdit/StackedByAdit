@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="830" viewBox="0 0 1420 830" fill="#fff" font-family="Arial, sans-serif" text-anchor="middle">
+<defs>
+  <clipPath id="frame"><rect width="1420" height="830" rx="36"/></clipPath>
+  <radialGradient id="a0"><stop stop-color="#1e1926"/><stop offset="1" stop-color="#1e1926" stop-opacity="0"/></radialGradient>
+  <radialGradient id="a1"><stop stop-color="#221418"/><stop offset="1" stop-color="#221418" stop-opacity="0"/></radialGradient>
+  <radialGradient id="a2"><stop stop-color="#1f3025"/><stop offset="1" stop-color="#1f3025" stop-opacity="0"/></radialGradient>
+  <radialGradient id="a3"><stop stop-color="#121821"/><stop offset="1" stop-color="#121821" stop-opacity="0"/></radialGradient>
+</defs>
+
+<g clip-path="url(#frame)">
+  <rect width="100%" height="100%" fill="#08070e"/>
+  <ellipse cx="310" cy="124" rx="445" ry="340" fill="url(#a0)"/>
+  <ellipse cx="1270" cy="132" rx="395" ry="325" fill="url(#a1)"/>
+  <ellipse cx="150" cy="658" rx="345" ry="365" fill="url(#a2)"/>
+  <ellipse cx="1150" cy="695" rx="348" ry="350" fill="url(#a3)"/>
+  <text x="710" y="86" font-size="25" letter-spacing="8" fill="#a8a4b3">STACK</text>
+  <g transform="translate(164 134)"><rect width="118" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="59" y="41.04" font-size="31" fill="#d2d1d8">C++</text></g>
+  <g transform="translate(299 134)"><rect width="234" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="117" y="41.04" font-size="31" fill="#d2d1d8">JavaScript</text></g>
+  <g transform="translate(550 134)"><rect width="234" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="117" y="41.04" font-size="31" fill="#d2d1d8">TypeScript</text></g>
+  <g transform="translate(801 134)"><rect width="168" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="84" y="41.04" font-size="31" fill="#d2d1d8">Python</text></g>
+  <g transform="translate(986 134)"><rect width="135" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="67.5" y="41.04" font-size="31" fill="#d2d1d8">HTML</text></g>
+  <g transform="translate(1138 134)"><rect width="118" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="59" y="41.04" font-size="31" fill="#d2d1d8">CSS</text></g>
+  <g transform="translate(181 215)"><rect width="151" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="75.5" y="41.04" font-size="31" fill="#d2d1d8">React</text></g>
+  <g transform="translate(349 215)"><rect width="184" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="92" y="41.04" font-size="31" fill="#d2d1d8">Next.js</text></g>
+  <g transform="translate(550 215)"><rect width="201" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="100.5" y="41.04" font-size="31" fill="#d2d1d8">Tailwind</text></g>
+  <g transform="translate(768 215)"><rect width="135" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="67.5" y="41.04" font-size="31" fill="#d2d1d8">Vite</text></g>
+  <g transform="translate(920 215)"><rect width="184" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="92" y="41.04" font-size="31" fill="#d2d1d8">Node.js</text></g>
+  <g transform="translate(1121 215)"><rect width="118" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="59" y="41.04" font-size="31" fill="#d2d1d8">Bun</text></g>
+  <g transform="translate(223.5 296)"><rect width="184" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="92" y="41.04" font-size="31" fill="#d2d1d8">Express</text></g>
+  <g transform="translate(424.5 296)"><rect width="135" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="67.5" y="41.04" font-size="31" fill="#d2d1d8">Hono</text></g>
+  <g transform="translate(576.5 296)"><rect width="184" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="92" y="41.04" font-size="31" fill="#d2d1d8">FastAPI</text></g>
+  <g transform="translate(777.5 296)"><rect width="234" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="117" y="41.04" font-size="31" fill="#d2d1d8">WebSockets</text></g>
+  <g transform="translate(1028.5 296)"><rect width="168" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="84" y="41.04" font-size="31" fill="#d2d1d8">Prisma</text></g>
+  <g transform="translate(190.5 377)"><rect width="234" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="117" y="41.04" font-size="31" fill="#d2d1d8">PostgreSQL</text></g>
+  <g transform="translate(441.5 377)"><rect width="184" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="92" y="41.04" font-size="31" fill="#d2d1d8">MongoDB</text></g>
+  <g transform="translate(642.5 377)"><rect width="151" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="75.5" y="41.04" font-size="31" fill="#d2d1d8">Redis</text></g>
+  <g transform="translate(810.5 377)"><rect width="201" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="100.5" y="41.04" font-size="31" fill="#d2d1d8">Supabase</text></g>
+  <g transform="translate(1028.5 377)"><rect width="201" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="100.5" y="41.04" font-size="31" fill="#d2d1d8">Firebase</text></g>
+  <g transform="translate(190.5 458)"><rect width="168" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="84" y="41.04" font-size="31" fill="#d2d1d8">Docker</text></g>
+  <g transform="translate(375.5 458)"><rect width="118" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="59" y="41.04" font-size="31" fill="#d2d1d8">AWS</text></g>
+  <g transform="translate(510.5 458)"><rect width="151" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="75.5" y="41.04" font-size="31" fill="#d2d1d8">Nginx</text></g>
+  <g transform="translate(678.5 458)"><rect width="234" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="117" y="41.04" font-size="31" fill="#d2d1d8">Cloudflare</text></g>
+  <g transform="translate(929.5 458)"><rect width="300" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="150" y="41.04" font-size="31" fill="#d2d1d8">GitHub Actions</text></g>
+  <g transform="translate(240 539)"><rect width="118" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="59" y="41.04" font-size="31" fill="#d2d1d8">Git</text></g>
+  <g transform="translate(375 539)"><rect width="168" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="84" y="41.04" font-size="31" fill="#d2d1d8">GitHub</text></g>
+  <g transform="translate(560 539)"><rect width="184" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="92" y="41.04" font-size="31" fill="#d2d1d8">Postman</text></g>
+  <g transform="translate(761 539)"><rect width="234" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="117" y="41.04" font-size="31" fill="#d2d1d8">Kubernetes</text></g>
+  <g transform="translate(1012 539)"><rect width="168" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="84" y="41.04" font-size="31" fill="#d2d1d8">BullMQ</text></g>
+  <g transform="translate(273 620)"><rect width="118" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="59" y="41.04" font-size="31" fill="#d2d1d8">MCP</text></g>
+  <g transform="translate(408 620)"><rect width="168" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="84" y="41.04" font-size="31" fill="#d2d1d8">OpenAI</text></g>
+  <g transform="translate(593 620)"><rect width="168" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="84" y="41.04" font-size="31" fill="#d2d1d8">Gemini</text></g>
+  <g transform="translate(778 620)"><rect width="217" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="108.5" y="41.04" font-size="31" fill="#d2d1d8">Anthropic</text></g>
+  <g transform="translate(1012 620)"><rect width="135" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="67.5" y="41.04" font-size="31" fill="#d2d1d8">Groq</text></g>
+  <g transform="translate(232 701)"><rect width="135" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="67.5" y="41.04" font-size="31" fill="#d2d1d8">tRPC</text></g>
+  <g transform="translate(384 701)"><rect width="118" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="59" y="41.04" font-size="31" fill="#d2d1d8">Zod</text></g>
+  <g transform="translate(519 701)"><rect width="217" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="108.5" y="41.04" font-size="31" fill="#d2d1d8">Turborepo</text></g>
+  <g transform="translate(753 701)"><rect width="234" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="117" y="41.04" font-size="31" fill="#d2d1d8">Cloudinary</text></g>
+  <g transform="translate(1004 701)"><rect width="184" height="61" rx="30.5" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".10" stroke-width="1.5"/><text x="92" y="41.04" font-size="31" fill="#d2d1d8">PostHog</text></g>
+</g>
+</svg>

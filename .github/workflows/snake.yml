@@ -14,8 +14,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: Platane/snk/svg-only@v3
-        id: snake-gif
+      - name: Generate light and dark contribution SVGs
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: StackedByAdit
           outputs: |
